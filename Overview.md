@@ -1,8 +1,17 @@
-Leia is a framework for managing definitions of data structures, known as **schemas**.
+Leia is a is a governance and metadata framework aimed at providing for managing definitions of data structures, known as **schemas**.
 It provides tools to define and store these *schema blueprints*, retrieve them,
 validate whether data conforms to the defined structure and rules, and process
 messages, including transforming them from one schema format to another before
 delivering them to various backends.
+
+Capabilities include
+
+* A versioned schema registry, to register various schemas with all primitive and custom data-types, bound by a maker-checker process, with customizable RBAC.
+* Ability to dynamically create classifications, PII, TIME_SENSITIVE etc
+* A RESTful interface and a console to manage the said schemas, to allow for easier integrations
+* A client to help serialize and de-serialize the data, at production and consumption levels respectively, with a fluid interface that can work with any infrastructure component.
+* Supports multiple types, json, avro and protobuf
+* Supports event multiplexing, multiplexing one event into different events
 
 
 ## Visual Overview
